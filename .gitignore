@@ -1,0 +1,13 @@
+# Simulation executables
+uart_sim
+baud_sim
+uart_integration_sim
+uart_loopback_sim
+
+# Waveforms
+*.vcd
+*.fst
+
+# Generated synthesis files
+*_synth.v
+

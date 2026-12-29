@@ -1,4 +1,5 @@
-module baud_generator #(
+`timescale 1ns/1ps
+module baud_gen #(
     parameter CLOCK_FREQ = 100_000_000, // 100 MHz
     parameter BAUD_RATE  = 9600
 )(
@@ -7,14 +8,17 @@ module baud_generator #(
     output reg  baud_tick
 );
 localparam integer DIV = CLOCK_FREQ / BAUD_RATE;
-reg [$clog2(DIV)-1:0] counter;
+localparam integer COUNTER_WIDTH = $clog2(DIV);
+
+localparam [COUNTER_WIDTH-1:0] TERMINAL_COUNT = COUNTER_WIDTH'(DIV - 1);
+reg [COUNTER_WIDTH-1:0] counter;
 always@(posedge clk)begin
     if(rst)begin
         baud_tick<=0;
         counter<=0;
     end
     else begin
-        if(counter == DIV-1) begin
+        if (counter == TERMINAL_COUNT) begin
         counter <= 0;
         baud_tick <= 1;
         end
