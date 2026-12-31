@@ -1,0 +1,156 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 10 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 35
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal          0             0          0.00%
+metal2     Vertical         5034          2362          53.08%
+metal3     Horizontal       6934          3399          50.98%
+metal4     Vertical         3428          2434          29.00%
+metal5     Horizontal       3475          2453          29.41%
+metal6     Vertical         3485          2462          29.35%
+metal7     Horizontal       1078           768          28.76%
+metal8     Vertical         1206           864          28.36%
+metal9     Horizontal        594           342          42.42%
+metal10    Vertical          594           342          42.42%
+---------------------------------------------------------------
+
+[INFO GRT-0197] Via related to pin nodes: 2080
+[INFO GRT-0198] Via related Steiner nodes: 23
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 2523
+[INFO GRT-0112] Final usage 3D: 8750
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1               0             0            0.00%             0 /  0 /  0
+metal2            2362           552           23.37%             0 /  0 /  0
+metal3            3399           483           14.21%             0 /  0 /  0
+metal4            2434            77            3.16%             0 /  0 /  0
+metal5            2453            58            2.36%             0 /  0 /  0
+metal6            2462            11            0.45%             0 /  0 /  0
+metal7             768             0            0.00%             0 /  0 /  0
+metal8             864             0            0.00%             0 /  0 /  0
+metal9             342             0            0.00%             0 /  0 /  0
+metal10            342             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            15426          1181            7.66%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 5608 um
+[INFO GRT-0014] Routed nets: 390
+[INFO GRT-0303] Global routing runtime = 00:00:00
+Clock sys_clk
+ 0.0857 source latency _600_/CK ^
+-0.0839 target latency _595_/CK ^
+ 0.1000 clock uncertainty
+ 0.0000 CRPR
+--------------
+ 0.1018 setup skew
+
+Clock sys_clk
+ 0.0835 source latency _612_/CK ^
+-0.0854 target latency _624_/CK ^
+-0.1000 clock uncertainty
+ 0.0000 CRPR
+--------------
+-0.1019 hold skew
+
+Startpoint: tx_start (input port clocked by sys_clk)
+Endpoint: _590_ (rising edge-triggered flip-flop clocked by sys_clk)
+Path Group: sys_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock sys_clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ tx_start (in)
+   0.04    1.04 v _351_/ZN (NAND2_X1)
+   0.06    1.10 v _352_/ZN (OR2_X1)
+   0.14    1.24 ^ _353_/ZN (AOI22_X1)
+   0.04    1.29 v _359_/ZN (NAND3_X1)
+   0.06    1.35 v _363_/Z (XOR2_X1)
+   0.05    1.40 ^ _364_/ZN (NOR3_X1)
+   0.00    1.40 ^ _590_/D (DFF_X1)
+           1.40   data arrival time
+
+  10.00   10.00   clock sys_clk (rise edge)
+   0.00   10.00   clock source latency
+   0.00   10.00 ^ clk (in)
+   0.04   10.04 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04   10.08 ^ clkbuf_3_0__f_clk/Z (CLKBUF_X3)
+   0.00   10.09 ^ _590_/CK (DFF_X1)
+  -0.10    9.99   clock uncertainty
+   0.00    9.99   clock reconvergence pessimism
+  -0.04    9.95   library setup time
+           9.95   data required time
+---------------------------------------------------------
+           9.95   data required time
+          -1.40   data arrival time
+---------------------------------------------------------
+           8.55   slack (MET)
+
+
+Startpoint: _622_ (rising edge-triggered flip-flop clocked by sys_clk)
+Endpoint: _622_ (rising edge-triggered flip-flop clocked by sys_clk)
+Path Group: sys_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock sys_clk (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.04    0.04 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.08 ^ clkbuf_3_7__f_clk/Z (CLKBUF_X3)
+   0.00    0.08 ^ _622_/CK (DFF_X1)
+   0.09    0.17 v _622_/Q (DFF_X1)
+   0.01    0.18 ^ _334_/ZN (INV_X1)
+   0.01    0.19 v _474_/ZN (OAI33_X1)
+   0.00    0.19 v _622_/D (DFF_X1)
+           0.19   data arrival time
+
+   0.00    0.00   clock sys_clk (rise edge)
+   0.00    0.00   clock source latency
+   0.00    0.00 ^ clk (in)
+   0.04    0.04 ^ clkbuf_0_clk/Z (CLKBUF_X3)
+   0.04    0.08 ^ clkbuf_3_7__f_clk/Z (CLKBUF_X3)
+   0.00    0.08 ^ _622_/CK (DFF_X1)
+   0.10    0.18   clock uncertainty
+   0.00    0.18   clock reconvergence pessimism
+   0.00    0.19   library hold time
+           0.19   data required time
+---------------------------------------------------------
+           0.19   data required time
+          -0.19   data arrival time
+---------------------------------------------------------
+           0.01   slack (MET)
+
+

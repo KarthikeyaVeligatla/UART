@@ -1,0 +1,170 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.190  1.400 ) um
+[INFO GPL-0004] CoreBBox: (  5.130  5.600 ) ( 49.210 49.000 ) um
+[INFO GPL-0036] Movable instances area:        587.860 um^2
+[INFO GPL-0037] Total instances area:          604.352 um^2
+[INFO GPL-0035] Pin density area adjust:        76.366 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:               391
+[INFO GPL-0007] Movable instances:                 329
+[INFO GPL-0008] Fixed instances:                    62
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                    410
+[INFO GPL-0011] Number of pins:                   1270
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 54.265 54.265 ) um
+[INFO GPL-0013] Core BBox: (  5.130  5.600 ) ( 49.210 49.000 ) um
+[INFO GPL-0016] Core area:                    1913.072 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                  1913.072 um^2
+[INFO GPL-0017] Fixed instances area:           16.492 um^2
+[INFO GPL-0018] Movable instances area:        664.226 um^2
+[INFO GPL-0019] Utilization:                    35.022 %
+[INFO GPL-0020] Standard cells area:           664.226 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 329	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00000011 HPWL: 4018090
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00000009 HPWL: 3335537
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00000011 HPWL: 3343111
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00000009 HPWL: 3345545
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000012 HPWL: 3347043
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[WARNING GPL-0302] Target density 0.3000 is too low for the available free area.
+Automatically adjusting to uniform density 0.3600.
+[INFO GPL-0023] Placement target density:       0.3600
+[INFO GPL-0024] Movable insts average area:      2.019 um^2
+[INFO GPL-0025] Ideal bin area:                  5.608 um^2
+[INFO GPL-0026] Ideal bin count:                   341
+[INFO GPL-0027] Total bin area:               1913.072 um^2
+[INFO GPL-0028] Bin count (X, Y):          16 ,     16
+[INFO GPL-0029] Bin size (W * H):       2.755 *  2.712 um
+[INFO GPL-0030] Number of bins:                    256
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9695 |  5.365930e+02 |   +0.00% |  5.78e-15 |      
+       10 |   0.9677 |  5.230120e+02 |   -2.53% |  9.41e-15 |      
+       20 |   0.9680 |  5.223065e+02 |   -0.13% |  1.53e-14 |      
+       30 |   0.9679 |  5.227575e+02 |   +0.09% |  2.50e-14 |      
+       40 |   0.9679 |  5.229195e+02 |   +0.03% |  4.07e-14 |      
+       50 |   0.9679 |  5.230705e+02 |   +0.03% |  6.63e-14 |      
+       60 |   0.9678 |  5.230930e+02 |   +0.00% |  1.08e-13 |      
+       70 |   0.9678 |  5.231255e+02 |   +0.01% |  1.76e-13 |      
+       80 |   0.9678 |  5.232430e+02 |   +0.02% |  2.86e-13 |      
+       90 |   0.9677 |  5.237330e+02 |   +0.09% |  4.67e-13 |      
+      100 |   0.9676 |  5.252120e+02 |   +0.28% |  7.60e-13 |      
+      110 |   0.9675 |  5.291880e+02 |   +0.76% |  1.24e-12 |      
+      120 |   0.9673 |  5.388340e+02 |   +1.82% |  2.02e-12 |      
+      130 |   0.9588 |  5.548485e+02 |   +2.97% |  3.28e-12 |      
+      140 |   0.9544 |  5.778005e+02 |   +4.14% |  5.35e-12 |      
+      150 |   0.9386 |  6.114305e+02 |   +5.82% |  8.71e-12 |      
+      160 |   0.9259 |  6.559545e+02 |   +7.28% |  1.42e-11 |      
+      170 |   0.9148 |  7.094595e+02 |   +8.16% |  2.31e-11 |      
+      180 |   0.8973 |  7.762395e+02 |   +9.41% |  3.77e-11 |      
+      190 |   0.8656 |  8.468875e+02 |   +9.10% |  6.13e-11 |      
+      200 |   0.8611 |  9.141050e+02 |   +7.94% |  9.99e-11 |      
+      210 |   0.8396 |  1.000500e+03 |   +9.45% |  1.63e-10 |      
+      220 |   0.8012 |  1.094239e+03 |   +9.37% |  2.65e-10 |      
+      230 |   0.7780 |  1.191138e+03 |   +8.86% |  4.32e-10 |      
+      240 |   0.7362 |  1.284993e+03 |   +7.88% |  7.03e-10 |      
+      250 |   0.7181 |  1.394020e+03 |   +8.48% |  1.15e-09 |      
+      260 |   0.6755 |  1.498435e+03 |   +7.49% |  1.87e-09 |      
+      270 |   0.6257 |  1.605844e+03 |   +7.17% |  3.04e-09 |      
+      280 |   0.5924 |  1.696477e+03 |   +5.64% |  4.95e-09 |      
+      290 |   0.5460 |  1.786158e+03 |   +5.29% |  8.07e-09 |      
+      300 |   0.5034 |  1.895389e+03 |   +6.12% |  1.31e-08 |      
+      310 |   0.4510 |  1.973536e+03 |   +4.12% |  2.14e-08 |      
+      320 |   0.4007 |  2.045111e+03 |   +3.63% |  3.49e-08 |      
+      330 |   0.3519 |  2.108744e+03 |   +3.11% |  5.68e-08 |      
+      340 |   0.3138 |  2.160570e+03 |   +2.46% |  8.53e-08 |      
+      350 |   0.2809 |  2.209381e+03 |   +2.26% |  1.26e-07 |      
+      360 |   0.2460 |  2.246171e+03 |   +1.67% |  1.85e-07 |      
+      370 |   0.2159 |  2.290319e+03 |   +1.97% |  2.73e-07 |      
+      380 |   0.1878 |  2.328780e+03 |   +1.68% |  4.02e-07 |      
+      390 |   0.1619 |  2.355747e+03 |   +1.16% |  5.92e-07 |      
+      400 |   0.1355 |  2.375720e+03 |   +0.85% |  8.72e-07 |      
+      410 |   0.1156 |  2.402865e+03 |   +1.14% |  1.28e-06 |      
+      420 |   0.1016 |  2.427290e+03 |   +1.02% |  1.89e-06 |      
+      421 |   0.0991 |  2.429289e+03 |          |  2.05e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 421
+[INFO GPL-1002] Placed Cell Area              664.2258
+[INFO GPL-1003] Available Free Area          1896.5800
+[INFO GPL-1004] Minimum Feasible Density        0.3600 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.3891
+[INFO GPL-1008]     - For 80% usage of free space: 0.4378
+[INFO GPL-1009]     - For 50% usage of free space: 0.7004
+[INFO GPL-1014] Final placement area: 664.23 (+0.00%)
+Startpoint: tx_start (input port clocked by sys_clk)
+Endpoint: _590_ (rising edge-triggered flip-flop clocked by sys_clk)
+Path Group: sys_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock sys_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ tx_start (in)
+   0.03    1.03 v _351_/ZN (NAND2_X1)
+   0.06    1.09 v _352_/ZN (OR2_X1)
+   0.13    1.22 ^ _353_/ZN (AOI22_X1)
+   0.04    1.26 v _359_/ZN (NAND3_X1)
+   0.06    1.32 v _363_/Z (XOR2_X1)
+   0.05    1.37 ^ _364_/ZN (NOR3_X1)
+   0.00    1.37 ^ _590_/D (DFF_X1)
+           1.37   data arrival time
+
+  10.00   10.00   clock sys_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+           9.90 ^ _590_/CK (DFF_X1)
+  -0.04    9.86   library setup time
+           9.86   data required time
+---------------------------------------------------------
+           9.86   data required time
+          -1.37   data arrival time
+---------------------------------------------------------
+           8.49   slack (MET)
+
+
+Startpoint: _604_ (rising edge-triggered flip-flop clocked by sys_clk)
+Endpoint: _619_ (rising edge-triggered flip-flop clocked by sys_clk)
+Path Group: sys_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock sys_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _604_/CK (DFF_X1)
+   0.08    0.08 ^ _604_/QN (DFF_X1)
+   0.01    0.09 v _460_/ZN (NOR4_X1)
+   0.00    0.09 v _619_/D (DFF_X1)
+           0.09   data arrival time
+
+   0.00    0.00   clock sys_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.10    0.10   clock uncertainty
+   0.00    0.10   clock reconvergence pessimism
+           0.10 ^ _619_/CK (DFF_X1)
+   0.01    0.11   library hold time
+           0.11   data required time
+---------------------------------------------------------
+           0.11   data required time
+          -0.09   data arrival time
+---------------------------------------------------------
+          -0.02   slack (VIOLATED)
+
+

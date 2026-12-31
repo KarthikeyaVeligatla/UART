@@ -1,0 +1,29 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+clock_tree_synthesis [-wire_unit unit] [-buf_list buflist] [-root_buf buf]
+   [-clk_nets nets] [-tree_buf buf] [-distance_between_buffers]
+   [-branching_point_buffers_distance] [-clustering_exponent]
+   [-clustering_unbalance_ratio] [-sink_clustering_size]
+   [-sink_clustering_max_diameter] [-macro_clustering_size]
+   [-macro_clustering_max_diameter] [-sink_clustering_enable] [-balance_levels]
+   [-sink_clustering_levels levels] [-num_static_layers]
+   [-sink_clustering_buffer] [-obstruction_aware] [-no_obstruction_aware]
+   [-apply_ndr strategy] [-sink_buffer_max_cap_derate] [-dont_use_dummy_load]
+   [-delay_buffer_derate] [-library] [-repair_clock_nets] [-no_insertion_delay] 
+
+repair_clock_inverters 
+report_cts [-out_file file]   
+report_clock_skew [-setup|-hold] [-clocks clocks] [-scenes scenes]
+   [-include_internal_latency] [-digits digits] 
+repair_timing [-setup] [-hold] [-recover_power percent_of_paths_with_slack]
+   [-setup_margin setup_margin] [-hold_margin hold_margin]
+   [-slack_margin slack_margin] [-libraries libs] [-allow_setup_violations]
+   [-sequence move_list] [-phases phases] [-skip_pin_swap] [-skip_gate_cloning]
+   [-skip_size_down] [-skip_buffering] [-skip_buffer_removal] [-skip_last_gasp]
+   [-skip_vt_swap] [-skip_crit_vt_swap] [-repair_tns tns_end_percent]
+   [-max_passes passes] [-max_iterations iterations]
+   [-max_buffer_percent buffer_percent] [-max_utilization util]
+   [-match_cell_footprint] [-max_repairs_per_pass max_repairs_per_pass]
+   [-verbose] 

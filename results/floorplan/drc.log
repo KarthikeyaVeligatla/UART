@@ -1,0 +1,7 @@
+Reading results/floorplan/UART_final.gds ..
+    0.0s FEOL checks
+    8.2s BEOL checks
+    9.0s Off-grid checks
+    9.0s ANTENNA checks
+    9.1s Writing report database: /home/karthikeya/VLSI_Projects/hp/UART/results/floorplan/UART_drc.lyrdb ..
+    9.1s Total violations: 0

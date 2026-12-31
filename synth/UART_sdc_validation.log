@@ -1,0 +1,71 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+Warning: There is 1 input port missing set_input_delay.
+  rx
+Startpoint: tx_start (input port clocked by sys_clk)
+Endpoint: _590_ (rising edge-triggered flip-flop clocked by sys_clk)
+Path Group: sys_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock sys_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ tx_start (in)
+   0.02    1.02 v _351_/ZN (NAND2_X1)
+   0.06    1.08 v _352_/ZN (OR2_X1)
+   0.12    1.21 ^ _353_/ZN (AOI22_X1)
+   0.04    1.24 v _359_/ZN (NAND3_X1)
+   0.06    1.30 v _363_/Z (XOR2_X1)
+   0.05    1.35 ^ _364_/ZN (NOR3_X1)
+   0.00    1.35 ^ _590_/D (DFF_X1)
+           1.35   data arrival time
+
+  10.00   10.00   clock sys_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+  -0.10    9.90   clock uncertainty
+   0.00    9.90   clock reconvergence pessimism
+           9.90 ^ _590_/CK (DFF_X1)
+  -0.04    9.86   library setup time
+           9.86   data required time
+---------------------------------------------------------
+           9.86   data required time
+          -1.35   data arrival time
+---------------------------------------------------------
+           8.52   slack (MET)
+
+
+Startpoint: _604_ (rising edge-triggered flip-flop clocked by sys_clk)
+Endpoint: _619_ (rising edge-triggered flip-flop clocked by sys_clk)
+Path Group: sys_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock sys_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _604_/CK (DFF_X1)
+   0.08    0.08 ^ _604_/QN (DFF_X1)
+   0.01    0.09 v _460_/ZN (NOR4_X1)
+   0.00    0.09 v _619_/D (DFF_X1)
+           0.09   data arrival time
+
+   0.00    0.00   clock sys_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.10    0.10   clock uncertainty
+   0.00    0.10   clock reconvergence pessimism
+           0.10 ^ _619_/CK (DFF_X1)
+   0.01    0.11   library hold time
+           0.11   data required time
+---------------------------------------------------------
+           0.11   data required time
+          -0.09   data arrival time
+---------------------------------------------------------
+          -0.02   slack (VIOLATED)
+
+

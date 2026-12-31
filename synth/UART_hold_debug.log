@@ -1,0 +1,35 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /opt/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+Startpoint: _604_ (rising edge-triggered flip-flop clocked by sys_clk)
+Endpoint: _619_ (rising edge-triggered flip-flop clocked by sys_clk)
+Path Group: sys_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock sys_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _604_/CK (DFF_X1)
+   0.0818    0.0818 ^ _604_/QN (DFF_X1)
+   0.0104    0.0922 v _460_/ZN (NOR4_X1)
+   0.0000    0.0922 v _619_/D (DFF_X1)
+             0.0922   data arrival time
+
+   0.0000    0.0000   clock sys_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.1000    0.1000   clock uncertainty
+   0.0000    0.1000   clock reconvergence pessimism
+             0.1000 ^ _619_/CK (DFF_X1)
+   0.0107    0.1107   library hold time
+             0.1107   data required time
+-------------------------------------------------------------
+             0.1107   data required time
+            -0.0922   data arrival time
+-------------------------------------------------------------
+            -0.0184   slack (VIOLATED)
+
+
